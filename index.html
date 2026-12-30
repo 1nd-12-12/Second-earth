@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second Earth: Magic & Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hud">
+        <div class="stat">
+            <span>❤️ HP:</span>
+            <div class="bar"><div id="hp-bar"></div></div>
+        </div>
+        <div class="stat">
+            <span>🔮 Mana:</span>
+            <div class="bar"><div id="mana-bar"></div></div>
+        </div>
+        <div id="score">⭐ Crystals: 0 | Monsters Defeated: 0</div>
+    </div>
+
+    <div id="controls">
+        <b>Controls:</b> Arrow Keys / WASD: Move | <b>Space:</b> Magic Spell | <b>E:</b> Talk to Villager
+    </div>
+
+    <div id="dialogue-box" class="hidden">
+        <strong id="speaker">Villager</strong>
+        <p id="dialogue-text">Welcome to Second Earth, traveler!</p>
+        <small>[Press E or Enter to close]</small>
+    </div>
+
+    <div id="game-over" class="hidden">
+        <h1>You Fell on Second Earth!</h1>
+        <p id="final-score"></p>
+        <button onclick="restartGame()">Play Again</button>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+    <script src="game.js"></script>
+</body>
+</html>
